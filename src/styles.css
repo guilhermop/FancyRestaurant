@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #f5f0e8;
+  --dark: #1a1208;
+  --gold: #c9a84c;
+  --gold-light: #e8d5a3;
+  --brown: #6b4c2a;
+  --text: #2d2010;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text);
+  font-family: 'Cormorant Garamond', serif;
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  background-color: var(--dark);
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header::before {
+  content: 'BELLA ITALIA';
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-size: 1.4rem;
+  letter-spacing: 0.3em;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav button {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--gold-light);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+nav button:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+nav button.active {
+  background-color: var(--gold);
+  color: var(--dark);
+  border-color: var(--gold);
+}
+
+/* CONTENT */
+#content {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* HOME PAGE */
+.home-hero {
+  position: relative;
+  height: 520px;
+  overflow: hidden;
+}
+
+.home-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.55);
+}
+
+.home-hero-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.home-hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.home-hero-text p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--gold-light);
+  letter-spacing: 0.1em;
+}
+
+.home-body {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+.home-body .divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.home-body .divider::before,
+.home-body .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--gold);
+}
+
+.home-body .divider span {
+  color: var(--gold);
+  font-size: 1.4rem;
+}
+
+.home-body p {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: var(--brown);
+  font-weight: 300;
+}
+
+/* MENU PAGE */
+.menu-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.menu-container h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 8px;
+  color: var(--dark);
+}
+
+.menu-subtitle {
+  text-align: center;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-bottom: 60px;
+}
+
+.menu-category {
+  margin-bottom: 50px;
+}
+
+.menu-category h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--gold);
+  border-bottom: 1px solid var(--gold-light);
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px dotted var(--gold-light);
+}
+
+.menu-item-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  margin-bottom: 4px;
+  color: var(--dark);
+}
+
+.menu-item-info p {
+  font-size: 0.95rem;
+  color: var(--brown);
+  font-style: italic;
+}
+
+.menu-item-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: var(--gold);
+  white-space: nowrap;
+  margin-left: 20px;
+}
+
+/* CONTACT PAGE */
+.contact-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-left h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 400;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.contact-left .tagline {
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 40px;
+}
+
+.contact-block {
+  margin-bottom: 32px;
+}
+
+.contact-block h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--gold);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.contact-block p {
+  font-size: 1.05rem;
+  color: var(--brown);
+  line-height: 1.8;
+}
+
+.contact-right {
+  background-color: var(--dark);
+  padding: 48px 40px;
+  color: var(--cream);
+}
+
+.contact-right h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--gold);
+  margin-bottom: 32px;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #3a2e1e;
+  font-size: 1rem;
+}
+
+.hours-row span:last-child {
+  color: var(--gold-light);
+}
+
+.hero-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px 60px;
+  background: linear-gradient(to top, rgba(20, 12, 5, 0.85), transparent);
+  color: #f5f0e8;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin: 0 0 8px 0;
+  color: #c9a84c;
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  margin: 0;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+/* Home text section */
+.home-section {
+  max-width: 750px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.home-section p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
