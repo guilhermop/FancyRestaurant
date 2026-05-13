@@ -8,7 +8,7 @@ A restaurant website built with vanilla JavaScript and Webpack, featuring tabbed
 
 ## About
 
-Bella Italia is a single-page application for a fictional Italian restaurant. The site uses JavaScript modules to dynamically render content for each tab — no page reloads required.
+Bella Italia is a single-page application for a fictional Italian restaurant. The site uses JavaScript modules to dynamically render content for each tab no page reloads required.
 
 ## Features
 
