@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/27721200/README.md)# Bella Italia 🍝
+ Bella Italia 🍝
 
 A restaurant website built with vanilla JavaScript and Webpack, featuring tabbed navigation and a dynamic DOM.
 
